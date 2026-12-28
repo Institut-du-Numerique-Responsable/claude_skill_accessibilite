@@ -1,5 +1,12 @@
 # Créez une déclaration d’accessibilité RGAA conforme
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 [![RGAA 4.1.2](https://img.shields.io/badge/RGAA-4.1.2-005AEE.svg)](https://accessibilite.numerique.gouv.fr/)
 [![Page publique](https://img.shields.io/badge/page-en%20ligne-brightgreen.svg)](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/)
