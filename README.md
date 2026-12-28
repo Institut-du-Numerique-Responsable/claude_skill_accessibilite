@@ -226,7 +226,7 @@ Le skill **valide la cohérence** des données avant génération :
         └── template.md          # Modèle RGAA 4.1.2 avec placeholders
 
 └── tests/
-    └── test_project.py          # Tests de conformité (23 tests)
+    └── test_project.py          # Tests de conformité (29 tests)
 
 └── .github/
     ├── workflows/

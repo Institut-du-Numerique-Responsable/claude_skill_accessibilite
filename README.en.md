@@ -226,7 +226,7 @@ The skill **validates the consistency** of the data before generation:
         └── template.md          # RGAA 4.1.2 template with placeholders
 
 └── tests/
-    └── test_project.py          # Compliance tests (23 tests)
+    └── test_project.py          # Compliance tests (29 tests)
 
 └── .github/
     ├── workflows/
