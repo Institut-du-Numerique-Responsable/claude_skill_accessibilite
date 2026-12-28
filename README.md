@@ -7,6 +7,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 [![RGAA 4.1.2](https://img.shields.io/badge/RGAA-4.1.2-005AEE.svg)](https://accessibilite.numerique.gouv.fr/)
 [![Page publique](https://img.shields.io/badge/page-en%20ligne-brightgreen.svg)](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/)
