@@ -3,6 +3,8 @@
 Toute contribution passe par une **pull request** — pas de push direct sur
 `main`.
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## Process
 
 1. Forker le dépôt et créer une branche descriptive
