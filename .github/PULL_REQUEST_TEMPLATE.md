@@ -23,10 +23,18 @@ Veuillez inclure un résumé des modifications et la motivation. Incluez les num
 - **Fichiers modifiés** : Listez les fichiers changés
 - **Références** : Lien vers le modèle officiel ou la documentation utilisée
 
+## Usage de l'IA
+
+<!-- Outil et modèle avec sa version, rôle, ce que vous avez relu ou testé. Sans IA, écrivez « aucune ». -->
+
+- Outil et modèle :
+- Rôle :
+- Relu ou testé par vous :
+
 ## Notes supplémentaires
 
 Ajoutez ici toute information supplémentaire utile pour la revue.
 
 ---
 
-*En soumettant cette pull request, vous acceptez que vos contributions soient licenciées sous [MIT License](LICENSE).*
+*En soumettant cette pull request, vous acceptez que vos contributions soient licenciées sous [MIT License](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite/blob/main/LICENSE).*
