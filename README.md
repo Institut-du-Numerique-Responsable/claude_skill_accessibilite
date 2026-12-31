@@ -224,7 +224,7 @@ Le skill **valide la cohérence** des données avant génération :
     │   └── quality.yml          # Intégration continue
     ├── PULL_REQUEST_TEMPLATE.md
     └── ISSUE_TEMPLATE/
-        └── bug.yml
+        └── bug.md
 ```
 
 ---

@@ -19,3 +19,13 @@ Toute contribution passe par une **pull request** — pas de push direct sur
 Utiliser les [issues GitHub](../../issues) pour signaler une non-conformité
 avec le modèle officiel, une erreur dans `template.md`, ou une amélioration
 du `SKILL.md`.
+
+## Usage de l'IA
+
+Vous avez utilisé un outil d'IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l'outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l'outil dans la description, sans l'ajouter comme auteur ou coauteur des commits.
